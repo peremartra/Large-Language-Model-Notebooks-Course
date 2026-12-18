@@ -353,14 +353,53 @@ _____________
 
 * Martra, P. (2024, December 26). Exploring GLU Expansion Ratios: Structured Pruning in Llama-3.2 Models. https://doi.org/10.31219/osf.io/qgxea
 
-```
-@software{optipfair2025,
-  author = {Pere Martra},
-  title = {OptiPFair: A Library for Structured Pruning of Large Language Models},
-  year = {2025},
-  url = {https://github.com/peremartra/optipfair}
+_____________
+# Citation
+
+If you use the notebooks or techniques in this repository in your research, thesis, or coursework, please cite the corresponding book rather than linking directly to individual notebook URLs:
+
+### For Applied LLMs, RAG, Vector Databases, Agents, Evaluation, Fine-Tuning & NL2SQL:
+
+**APA:**
+Martra, P. (2024). *Large Language Models Projects: Apply and Implement Strategies for Large Language Models*. Apress. https://doi.org/10.1007/979-8-8688-0515-8
+
+**BibTeX:**
+```bibtex
+@book{martra2024llmprojects,
+  title={Large Language Models Projects: Apply and Implement Strategies for Large Language Models},
+  author={Martra, Pere},
+  year={2024},
+  publisher={Apress},
+  isbn={979-8-8688-0514-1},
+  doi={10.1007/979-8-8688-0515-8},
+  url={https://doi.org/10.1007/979-8-8688-0515-8}
 }
 ```
+
+### For Structural Pruning, Knowledge Distillation & Efficient SLMs (`6-PRUNING`):
+
+**APA:**
+Martra, P. (2026). *Rearchitecting LLMs: Structural techniques for efficient models*. Manning Publications. ISBN 9781633434332.
+
+**BibTeX:**
+```bibtex
+@book{martra2026rearchitecting,
+  title={Rearchitecting LLMs: Structural techniques for efficient models},
+  author={Martra, Pere},
+  isbn={9781633434332},
+  year={2026},
+  publisher={Manning Publications},
+  url={https://www.manning.com/books/rearchitecting-llms}
+}
+
+@software{optipfair2025,
+  author={Martra, Pere},
+  title={OptiPFair: A Library for Structured Pruning of Large Language Models},
+  year={2025},
+  url={https://github.com/peremartra/optipfair}
+}
+```
+
 
 
 

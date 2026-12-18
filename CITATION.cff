@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these notebooks or the techniques described in the course and book, please cite the book using the metadata below."
+title: "Large Language Models Projects: Apply and Implement Strategies for Large Language Models"
+type: software
+authors:
+  - family-names: "Martra"
+    given-names: "Pere"
+    orcid: "https://orcid.org/0009-0003-1058-5815"
+repository-code: "https://github.com/peremartra/Large-Language-Model-Notebooks-Course"
+url: "https://doi.org/10.1007/979-8-8688-0515-8"
+license: MIT
+preferred-citation:
+  type: book
+  title: "Large Language Models Projects: Apply and Implement Strategies for Large Language Models"
+  authors:
+    - family-names: "Martra"
+      given-names: "Pere"
+      orcid: "https://orcid.org/0009-0003-1058-5815"
+  publisher:
+    name: "Apress"
+  year: 2024
+  doi: "10.1007/979-8-8688-0515-8"
+  isbn: "979-8-8688-0514-1"
+  url: "https://doi.org/10.1007/979-8-8688-0515-8"
